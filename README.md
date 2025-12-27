@@ -41,29 +41,6 @@
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code)
 
----
-
-##  GitHub Stats  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yogeshghanghav&show_icons=true&theme=github&cache_seconds=1800" />
-</p>
-
----
-
-##  GitHub Streak  
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Yogeshghanghav&hide_border=true"/>
-</p>
-
----
-
-##  GitHub Trophies  
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Yogeshghanghav&row=1&no-frame=true"/>
-</p>
 
 ---
 
@@ -80,7 +57,7 @@
 
 ---
 
-## 📫Connect With Me  
+## Connect With Me  
 
 -  LinkedIn: https://www.linkedin.com/in/yogesh-ghanghav-389054296  
 -  Email: [yogeshghanghav77@gmail.com](mailto:yogeshghanghav77@gmail.com)  
